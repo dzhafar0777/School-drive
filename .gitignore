@@ -1,0 +1,47 @@
+
+# Private application configuration
+/config/config.php
+/config.php
+/.env
+/.env.*
+!/.env.example
+
+# Legacy database configuration
+# Review before committing if this file contains credentials
+/database.php
+
+# Runtime data and logs
+/storage/*
+!/storage/private/
+!/storage/private/.gitkeep
+!/storage/logs/
+!/storage/logs/.gitkeep
+*.log
+
+# User uploaded files
+/uploads/*
+!/uploads/.gitkeep
+
+# Dependencies
+/vendor/
+
+# Testing and cache
+/.phpunit.cache/
+/.cache/
+/tmp/
+/temp/
+
+# IDE and editor settings
+/.idea/
+/.vscode/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+*.swo

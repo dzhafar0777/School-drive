@@ -1,4 +1,0 @@
-# Add these entries to the repository's root .gitignore
-/config/app.php
-/storage/private/*
-!/storage/private/.gitkeep
